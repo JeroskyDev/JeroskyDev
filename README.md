@@ -26,6 +26,6 @@ Coding Languages I master:
 
 Coding Languages that i´m learning: 
 
-[![My Skills](https://skillicons.dev/icons?i=lua,html,css,js,cs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,cs)](https://skillicons.dev)
 
 
